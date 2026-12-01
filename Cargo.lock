@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
-name = "advent-of-code"
+name = "aoc-2026"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+]
+
+[[package]]
+name = "aoc-utils"
 version = "0.1.0"
